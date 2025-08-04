@@ -8,8 +8,8 @@ function App() {
   useEffect(() => {
     const fetchPlatformMetrics = async () => {
       const url = errorMode
-        ? "http://localhost:5000/api/platform-commission-metrics?error=true"
-        : "http://localhost:5000/api/platform-commission-metrics";
+        ? "https://candidate-001-powerofaum-module-metrics.onrender.com/api/platform-commission-metrics?error=true"
+        : "https://candidate-001-powerofaum-module-metrics.onrender.com/api/platform-commission-metrics";
       try {
         const res = await fetch(url);
         const data = await res.json();
@@ -21,8 +21,8 @@ function App() {
 
     const fetchOverallMetrics = async () => {
       const url = errorMode
-        ? "http://localhost:5000/api/overall-metrics?error=true"
-        : "http://localhost:5000/api/overall-metrics";
+        ? "https://candidate-001-powerofaum-module-metrics.onrender.com/api/overall-metrics?error=true"
+        : "https://candidate-001-powerofaum-module-metrics.onrender.com/api/overall-metrics";
       try {
         const res = await fetch(url);
         const data = await res.json();
