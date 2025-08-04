@@ -1,12 +1,33 @@
-# React + Vite
+This is the tech assessment Submission module for PowerOfAum, a SaaS platform :
+> Frontend: React
+> Backend: NodeJs, ExpressJs & Cors (MVC Folder structure)
+> Style: Vanilla CSS
+-------------------------------------------------------------------------------------------------------------------
+-> RUNNING PROJECT:
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+->Activating BACKEND
+cd Backend
+node index.js
 
-Currently, two official plugins are available:
+->ACTIVATING/INSTALLING & RUNNING FRONTEND
+Simultaneously open another terminal 
+npm install
+npm run dev
+-------------------------------------------------------------------------------------------------------------------
+BACKEND:
+-> created two endpoints:
+GET /api/platform-commission-metrics
+GET /api/overall-metrics
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+-> Follows MVC structure (routes and controllers inside src/)
+-> Each response is wrapped in a success: true/false block
+-> Supports error simulation using ?error=true query param
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+FRONTEND:
+used useEffect() hook to fetch data to fetch both API
+displays data with clean layout
+a toggle button is present to switch between error mode and success mode (normally shouldnt be added for but just for submission and testing purpose)
+proper error handling with UI
+-------------------------------------------------------------------------------------------------------------------
+AUTHOR: HARSH BHARDWAJ(VOX)
+Frontend-focused full-stack dev | React, NodeJs, NextJs, UI/UX 
